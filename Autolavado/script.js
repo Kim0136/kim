@@ -150,34 +150,14 @@ const formularioPedido = document.getElementById("form-confirmar");
 const mensajePedido = document.getElementById("mensaje-pedido");
 
 function mostrarMensajePedido(texto, estado) {
-   mensajePedido.textContent = texto;
-   mensajePedido.className = estado;
-}
-
-function mostrarConfirmacionPedido(nombre, direccion, fecha, horario, elegidos) {
-   actualizarResumenCompra();
-   const total = document.getElementById("total-final").textContent.trim();
-   mensajePedido.textContent = "";
-  
-   const textoExito = document.createElement("p");
-   textoExito.textContent = nombre + ", tu pedido se confirmó para entrega en " + direccion + " el día " + fecha + " a las " + horario + " hrs.";
-   mensajePedido.append(textoExito);
-
-   const lista = document.createElement("ul");
-   for (const campo of elegidos) {
-       const renglon = document.createElement("li");
-       renglon.textContent = campo.value + " x " + campo.dataset.nombreProducto;
-       lista.append(renglon);
+   if (mensajePedido) {
+       mensajePedido.textContent = texto;
+       mensajePedido.className = estado;
    }
-   const importe = document.createElement("strong");
-   importe.textContent = "Total a pagar: $" + total;
-   mensajePedido.append(lista, importe);
-   mensajePedido.className = "pedido-exito";
 }
 
 if (formularioPedido) {
    formularioPedido.addEventListener("submit", function (evento) {
-       evento.preventDefault();
        const cliente = document.getElementById("cliente-pedido");
        const nombre = cliente.value.trim();
        const campoDireccion = document.getElementById("direccion-pedido");
@@ -187,18 +167,21 @@ if (formularioPedido) {
        const campos = Array.from(document.querySelectorAll("[data-cantidad-pedido]"));
 
        if (!nombre) {
+           evento.preventDefault();
            mostrarMensajePedido("Escribe tu nombre.", "pedido-error");
            cliente.focus();
            return;
        }
 
        if (!direccion) {
+           evento.preventDefault();
            mostrarMensajePedido("Escribe tu dirección de entrega.", "pedido-error");
            campoDireccion.focus();
            return;
        }
 
        if (!fecha) {
+           evento.preventDefault();
            mostrarMensajePedido("Selecciona una fecha de entrega.", "pedido-error");
            document.getElementById("fecha-pedido").focus();
            return;
@@ -206,6 +189,7 @@ if (formularioPedido) {
 
        const invalido = campos.find(campo => !campo.validity.valid);
        if (invalido) {
+           evento.preventDefault();
            mostrarMensajePedido("Revisa las cantidades.", "pedido-error");
            invalido.focus();
            return;
@@ -213,10 +197,11 @@ if (formularioPedido) {
 
        const elegidos = campos.filter(campo => Number(campo.value) > 0);
        if (elegidos.length === 0) {
+           evento.preventDefault();
            mostrarMensajePedido("Agrega al menos un producto.", "pedido-error");
            return;
        }
 
-       mostrarConfirmacionPedido(nombre, direccion, fecha, horario, elegidos);
+       // Si todo es correcto, NO se detiene el evento y viaja directo a recibir_pedido.php
    });
 }
