@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>iPoint Store | Dispositivos y Shopping</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <header>
+    <nav class="menu">
+      <h2>iPoint Store</h2>
+      <a href="index.html">Inicio</a>
+      <a href="#phone">Cell Phone</a>
+      <a href="#tablet">Tablet</a>
+      <a href="#laptop">Laptop</a>
+      <a href="#otros">Otros</a>
+      <a href="#shopping">Shopping</a>
+      <a href="ofertas.html">Ofertas</a>
+      <a href="garantia.html">Garantia</a>
+      <a g href="soporte.html">Soporte</a>
+      <a href="historial_pedido.php">Historial</a>
+      <a href="actualizar_pedido.php">Actualizar pedido</a>
+      <a href="eliminar_pedido.php">Eliminar pedido</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- CELL PHONE -->
+    <section id="phone" aria-labelledby="titulo-cell-phone">
+      <h1 id="titulo-cell-phone">Cell Phone</h1>
+      <div class="contenedor-productos">
+        <article class="producto">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTD1LvoI-epOmYxsf6amKewVNtF4bv207Yq620IbNbegw&s=10" alt="iPhone Duo">
+          <h3>iPhone Duo</h3>
+          <p>Pantallas: interior plegable OLED de 7.6 pulgadas y exterior OLED de 5.4 pulgadas.<br>
+          Almacenamiento: 256 GB.<br>
+          Procesador: Chip A20 Pro.<br>
+          Cámaras: sistema Fusion trasero de 48 MP, cámara Center Stage de 12 MP en pantalla exterior y cámara bajo pantalla para FaceTime.</p>
+          <p class="precio">$47,999 MXN</p>
+          <label for="cantidad-phone-1">Cantidad: </label>
+          <input type="number" id="cantidad-phone-1" min="0" max="999" step="1" value="0" data-cantidad-pedido data-nombre-producto="iPhone Duo" name="cantidades[iphone_duo]" form="form-confirmar">
+          <label for="color-phone-1">Color disponible: </label>
+          <select id="color-phone-1" name="colores[iphone_duo]" form="form-confirmar">
+            <option value="Blanco estelar">Blanco estelar</option>
+            <option value="Cielo nocturno">Cielo nocturno</option>
+          </select>
+          <p>Subtotal: $<span id="subtotal-phone-1">0.00</span> MXN</p>
+        </article>
+
+        <article class="producto">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXMAr8DWLx8AJathjdkx6wM2mYdhV886ACSzIwdwDkKA&s=10" alt="Samsung Galaxy Z Fold8">
+          <h3>Samsung Galaxy Z Fold8</h3>
+          <p>Pantallas: principal plegable de 7.6 pulgadas y exterior de 5.5 pulgadas.<br>
+          Almacenamiento: 256 GB.<br>
+          Procesador: Snapdragon 8 Elite Gen 5 for Galaxy.<br>
+          Cámaras: doble cámara trasera de 50 MP + 50 MP y cámara frontal de 12 MP.</p>
+          <p class="precio">$44,999 MXN</p>
+          <label for="cantidad-phone-2">Cantidad: </label>
+          <input type="number" id="cantidad-phone-2" min="0" max="999" step="1" value="0" data-cantidad-pedido data-nombre-producto="Samsung Galaxy Z Fold8" name="cantidades[samsung_galaxy_z_fold8]" form="form-confirmar">
+          <label for="color-phone-2">Color disponible: </label>
+          <select id="color-phone-2" name="colores[samsung_galaxy_z_fold8]" form="form-confirmar">
+            <option value="Grafito">Grafito</option>
+            <option value="Crema">Crema</option>
+            <option value="Lavanda">Lavanda</option>
+            <option value="Pistache">Pistache</option>
+          </select>
+          <p>Subtotal: $<span id="subtotal-phone-2">0.00</span> MXN</p>
+        </article>
+
+        <article class="producto">
+          <img src="https://los40.com/resizer/v2/KKVA3ZYD35A2FBE7SYEOGW2LWY.jpg?auth=f987cdc37999d175cd31827e161dd88077c8db6c701a49d2f4c93448e3b2c0e4" alt="Xiaomi 18 Fold">
+          <h3>Xiaomi 18 Fold</h3>
+          <p>Pantallas: interna AMOLED LTPO de 7.58" (2364x1672) y externa AMOLED LTPO de 5.38" (1712x1168).<br>
+          Almacenamiento: 256 GB.<br>
+          Procesador: Xiaomi XRING 03.<br>
+          Cámaras: principal de 200 MP (sensor 1/1.56", apertura f/1.7).</p>
+          <p class="precio">$45,000 MXN</p>
+          <label for="cantidad-phone-3">Cantidad: </label>
+          <input type="number" id="cantidad-phone-3" min="0" max="999" step="1" value="0" data-cantidad-pedido data-nombre-producto="Xiaomi 18 Fold" name="cantidades[xiaomi_18_fold]" form="form-confirmar">
+          <label for="color-phone-3">Color disponible: </label>
+          <select id="color-phone-3" name="colores[xiaomi_18_fold]" form="form-confirmar">
+            <option value="Negro">Negro</option>
+            <option value="Blanco">Blanco</option>
+            <option value="Rojo">Rojo</option>
+            <option value="Edición Cerámica">Edición Cerámica</option>
+          </select>
+          <p>Subtotal: $<span id="subtotal-phone-3">0.00</span> MXN</p>
+        </article>
+
+        <article class="producto">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSoWnzIkgMJVAAisWMW4Z8lKZ99eOF6oKiM7xHo97-3Hz9VMepEmpukalo&s=10" alt="iPhone 18 Pro Max">
+          <h3>iPhone 18 Pro Max</h3>
+          <p>Pantalla: OLED Super Retina XDR sin marco de 6.9 pulgadas.<br>
+          Almacenamiento: 256 GB.<br>
+          Procesador: Chip Apple A20 Pro.<br>
+          Cámaras: principal trasera de 48 MP y cámara frontal de 18 MP.</p>
+          <p class="precio">$32,000 MXN</p>
+          <label for="cantidad-phone-4">Cantidad: </label>
+          <input type="number" id="cantidad-phone-4" min="0" max="999" step="1" value="0" data-cantidad-pedido data-nombre-producto="iPhone 18 Pro Max" name="cantidades[iphone_18_pro_max]" form="form-confirmar">
+          <label for="color-phone-4">Color disponible: </label>
+          <select id="color-phone-4" name="colores[iphone_18_pro_max]" form="form-confirmar">
+            <option value="Burdeos">Burdeos</option>
+            <option value="Azul glacial">Azul glacial</option>
+            <option value="Plata">Plata</option>
+            <option value="Negro">Negro</option>
+          </select>
+          <p>Subtotal: $<span id="subtotal-phone-4">0.00</span> MXN</p>
+        </article>
+
+        <article class="producto">
+          <img src="https://images.samsung.com/is/image/samsung/p6pim/mx/feature/166990865/mx-feature-smartphones-551480558?$FB_TYPE_A_MO_JPG$" alt="Samsung Galaxy S26 Ultra">
+          <h3>Samsung Galaxy S26 Ultra</h3>
+          <p>Pantalla: Dynamic AMOLED 2X de 6.9 pulgadas con resolución QHD+.<br>
+          Almacenamiento: 256 GB.<br>
+          Procesador: Qualcomm Snapdragon 8 Elite Gen 5 for Galaxy.<br>
+          Cámaras: módulo cuádruple trasero con sensor principal de 200 MP y cámara frontal de 12 MP.</p>
+          <p class="precio">$32,999 MXN</p>
+          <label for="cantidad-phone-5">Cantidad: </label>
+          <input type="number" id="cantidad-phone-5" min="0" max="999" step="1" value="0" data-cantidad-pedido data-nombre-producto="Samsung Galaxy S26 Ultra" name="cantidades[samsung_galaxy_s26_ultra]" form="form-confirmar">
+          <label for="color-phone-5">Color disponible: </label>
+          <select id="color-phone-5" name="colores[samsung_galaxy_s26_ultra]" form="form-confirmar">
+            <option value="Violeta cobalto">Violeta cobalto</option>
+            <option value="Azul cielo">Azul cielo</option>
+            <option value="Negro">Negro</option>
+            <option value="Blanco">Blanco</option>
+            <option value="Plata sombra">Plata sombra</option>
+            <option value="Oro rosa">Oro rosa</option>
+          </select>
+          <p>Subtotal: $<span id="subtotal-phone-5">0.00</span> MXN</p>
+        </article>
+
+        <article class="producto">
+          <img src="https://fanaticosdelhardware.com/wp-content/uploads/2026/09/Xiaomi-18-Pro-Max-captura.jpg" alt="Xiaomi 18 Pro Max">
+          <h3>Xiaomi 18 Pro Max</h3>
+          <p>Pantalla: AMOLED de 6.9 pulgadas con resolución 1.5K.<br>
+          Almacenamiento: 256 GB.<br>
+          Procesador: Qualcomm Snapdragon 8 Elite Extreme Gen 6.<br>
+          Cámaras: sistema trasero con sensor principal de 200 MP y cámara frontal de 50 MP.</p>
+          <p class="precio">$32,999 MXN</p>
+          <label for="cantidad-phone-6">Cantidad: </label>
+          <input type="number" id="cantidad-phone-6" min="0" max="999" step="1" value="0" data-cantidad-pedido data-nombre-producto="Xiaomi 18 Pro Max" name="cantidades[xiaomi_18_pro_max]" form="form-confirmar">
+          <label for="color-phone-6">Color disponible: </label>
+          <select id="color-phone-6" name="colores[xiaomi_18_pro_max]" form="form-confirmar">
+            <option value="Negro">Negro</option>
+            <option value="Blanco">Blanco</option>
+            <option value="Azul cósmico">Azul cósmico</option>
+            <option value="Rojo terciopelo">Rojo terciopelo</option>
+          </select>
+          <p>Subtotal: $<span id="subtotal-phone-6">0.00</span> MXN</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- TABLET -->
+    <section id="tablet" aria-labelledby="titulo-tablet">
+      <h2 id="titulo-tablet">Tablets</h2>
+      <div class="contenedor-tablets">
+        <article class="tabletas producto">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7j5N5rPJb-KRWMiYmVd3fkOlGQeP-T8_J3ShOHDuzJA&s=10" alt="Apple iPad 11">
+          <h3>Apple iPad 11</h3>
+          <h4>Características</h4>
+          <p>Pantalla: Liquid Retina de 11 pulgadas (2360x1640) con True Tone y 500 nits de brillo.</p>
+          <p>Procesador: Chip A16 con 6 GB de RAM.</p>
+          <p>Almacenamiento: 128 GB.</p>
+          <p>Cámaras: Trasera gran angular de 12 MP (video 4K) y frontal horizontal de 12 MP con Center Stage.</p>
+          <select id="color-tab-1" name="colores[apple_ipad_11]" form="form-confirmar">
+            <option value="">Elija el color de su dispositivo</option>
+            <option value="Plata">Plata</option>
+            <option value="Azul">Azul</option>
+            <option value="Rosa">Rosa</option>
+            <option value="Amarillo">Amarillo</option>
+          </select>
+          <p class="precio">$10,999 MXN</p>
+          <label for="cantidad-tab-1">Cantidad: </label>
+          <input id="cantidad-tab-1" type="number" min="0" max="999" step="1" value="0" data-cantidad-pedido data-nombre-producto="Apple iPad 11" name="cantidades[apple_ipad_11]" form="form-confirmar">
+          <p>Subtotal: $<span id="subtotal-tab-1">0.00</span> MXN</p>
+        </article>
+
+        <article class="tabletas producto">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTIXiU4ifMrBqp-rvv69eKr9s2rTbiHuyASznVFIqUvjw&s=10" alt="Apple iPad Air 11">
+          <h3>Apple iPad Air 11</h3>
+          <h4>Características</h4>
+          <p>Pantalla: Liquid Retina de 11 pulgadas (2360x1640, 264 ppi), gama cromática P3 y True Tone.</p>
+          <p>Procesador: Chip M4 con soporte para Apple Intelligence y 12 GB de RAM.</p>
+          <p>Almacenamiento: 512 GB.</p>
+          <p>Cámaras: Cámara frontal Center Stage de 12 MP, trasera gran angular de 12 MP (video 4K).</p>
+          <select id="color-tab-2" name="colores[apple_ipad_air_11]" form="form-confirmar">
+            <option value="">Elija el color de su dispositivo</option>
+            <option value="Gris espacial">Gris espacial</option>
+            <option value="Azul">Azul</option>
+            <option value="Morado">Morado</option>
+            <option value="Blanco estelar">Blanco estelar</option>
+          </select>
+          <p class="precio">$18,799 MXN</p>
+          <label for="cantidad-tab-2">Cantidad: </label>
+          <input id="cantidad-tab-2" type="number" min="0" max="999" step="1" value="0" data-cantidad-pedido data-nombre-producto="Apple iPad Air 11" name="cantidades[apple_ipad_air_11]" form="form-confirmar">
+          <p>Subtotal: $<span id="subtotal-tab-2">0.00</span> MXN</p>
+        </article>
+
+        <article class="tabletas producto">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSneVjixz5gcZV4gxwdcmdEPcX8WO2PkzCvfrS16q-uxg&s" alt="Samsung Galaxy Tab S10 FE">
+          <h3>Samsung Galaxy Tab S10 FE</h3>
+          <h4>Características</h4>
+          <p>Pantalla: 10.9" TFT LCD (2,304x1,440 WUXGA+), 90 Hz y hasta 800 nits de brillo.</p>
+          <p>Procesador: Exynos 1580 Octa-Core con 12 GB de RAM.</p>
+          <p>Almacenamiento: 256 GB.</p>
+          <p>Cámaras: trasera de 13 MP y frontal de 12 MP, ambas con grabación de video en 4K.</p>
+          <select id="color-tab-3" name="colores[samsung_galaxy_tab_s10_fe]" form="form-confirmar">
+            <option value="">Elija el color de su dispositivo</option>
+            <option value="Gris">Gris</option>
+            <option value="Azul">Azul</option>
+            <option value="Plata">Plata</option>
+          </select>
+          <p class="precio">$10,599 MXN</p>
+          <label for="cantidad-tab-3">Cantidad: </label>
+          <input id="cantidad-tab-3" type="number" min="0" max="999" step="1" value="0" data-cantidad-pedido data-nombre-producto="Samsung Galaxy Tab S10 FE" name="cantidades[samsung_galaxy_tab_s10_fe]" form="form-confirmar">
+          <p>Subtotal: $<span id="subtotal-tab-3">0.00</span> MXN</p>
+        </article>
+
+        <article class="tabletas producto">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSD0Gp6ei2oORsQpcy14Woy2a-bfNcvlefh70CSIVN3SQ&s=10" alt="Samsung Galaxy Tab A11">
+          <h3>Samsung Galaxy Tab A11</h3>
+          <h4>Características</h4>
+          <p>Pantalla: LCD TFT de 8.7" (1340x800) a 90 Hz.</p>
+          <p>Procesador: MediaTek Helio G99 Octa-Core.</p>
+          <p>Almacenamiento: 128 GB.</p>
+          <p>Cámaras: cámara trasera de 8 MP con enfoque automático y una cámara frontal de 5 MP.</p>
+          <select id="color-tab-4" name="colores[samsung_galaxy_tab_a11]" form="form-confirmar">
+            <option value="">Elija el color de su dispositivo</option>
+            <option value="Gris">Gris</option>
+            <option value="Plata">Plata</option>
+          </select>
+          <p class="precio">$3,999 MXN</p>
+          <label for="cantidad-tab-4">Cantidad: </label>
+          <input id="cantidad-tab-4" type="number" min="0" max="999" step="1" value="0" data-cantidad-pedido data-nombre-producto="Samsung Galaxy Tab A11" name="cantidades[samsung_galaxy_tab_a11]" form="form-confirmar">
+          <p>Subtotal: $<span id="subtotal-tab-4">0.00</span> MXN</p>
+        </article>
+
+        <article class="tabletas producto">
+          <img src="data:image/jpeg;base64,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" alt="Xiaomi Redmi Pad 2">
+          <h3>Xiaomi Redmi Pad 2</h3>
+          <h4>Características</h4>
+          <p>Pantalla: IPS de 11" con resolución 2.5K (2560x1600), tasa de refresco de hasta 90 Hz.</p>
+          <p>Procesador: MediaTek Helio G100-Ultra (6 nm) con GPU Mali-G57 MC2.</p>
+          <p>Almacenamiento: 256 GB.</p>
+          <p>Cámaras: Cámara trasera de 8 MP y frontal de 5 MP (video 1080p/720p a 30 fps).</p>
+          <select id="color-tab-5" name="colores[xiaomi_redmi_pad_2]" form="form-confirmar">
+            <option value="">Elija el color de su dispositivo</option>
+            <option value="Gris">Gris</option>
+            <option value="Plata">Plata</option>
+          </select>
+          <p class="precio">$3,999 MXN</p>
+          <label for="cantidad-tab-5">Cantidad: </label>
+          <input id="cantidad-tab-5" type="number" min="0" max="999" step="1" value="0" data-cantidad-pedido data-nombre-producto="Xiaomi Redmi Pad 2" name="cantidades[xiaomi_redmi_pad_2]" form="form-confirmar">
+          <p>Subtotal: $<span id="subtotal-tab-5">0.00</span> MXN</p>
+        </article>
+
+        <article class="tabletas producto">
+          <img src="data:image/jpeg;base64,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" alt="Lenovo Idea Tab">
+          <h3>Lenovo Idea Tab</h3>
+          <h4>Características</h4>
+          <p>Pantalla: 11" IPS con resolución 2.5K (2560x1600) y tasa de refresco de 90 Hz.</p>
+          <p>Procesador: MediaTek Dimensity 6300.</p>
+          <p>Almacenamiento: 256 GB.</p>
+          <p>Cámaras: cámara trasera de 8 MP.</p>
+          <select id="color-tab-6" name="colores[lenovo_idea_tab]" form="form-confirmar">
+            <option value="">Elija el color de su dispositivo</option>
+            <option value="Luna Gray">Luna Gray</option>
+            <option value="Polar Blue">Polar Blue</option>
+            <option value="Sand Rose">Sand Rose</option>
+          </select>
+          <p class="precio">$5,800 MXN</p>
+          <label for="cantidad-tab-6">Cantidad: </label>
+          <input id="cantidad-tab-6" type="number" min="0" max="999" step="1" value="0" data-cantidad-pedido data-nombre-producto="Lenovo Idea Tab" name="cantidades[lenovo_idea_tab]" form="form-confirmar">
+          <p>Subtotal: $<span id="subtotal-tab-6">0.00</span> MXN</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- LAPTOP -->
+    <section id="laptop" aria-labelledby="titulo-laptop">
+      <h2 id="titulo-laptop">Nuestras laptops</h2>
+      <div class="contenedor-productos">
+        <article class="producto">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTEreT5PGTPAAa9PXrVNqnfw3ttgLcN9jKYoKQ03KTVWg&s=10" alt="HP 14-dq">
+          <h3>HP 14-dq</h3>
+          <p>Procesador gama media: Intel Core i3. Cámara web integrada HP True Vision 720p HD con reducción temporal de ruido y micrófonos digitales de doble matriz integrados. Panel LCD SVA o IPS de 14 pulgadas. Almacenamiento de 256 GB.</p>
+          <p class="precio">Precio: $9,999.00</p>
+          <label for="cantidad-lap-1">Cantidad: </label>
+          <input type="number" id="cantidad-lap-1" min="0" max="999" step="1" value="0" data-cantidad-pedido data-nombre-producto="HP 14-dq" name="cantidades[hp_14_dq]" form="form-confirmar">
+          <select id="color-lap-1" name="colores[hp_14_dq]" form="form-confirmar">
+            <option value="">Elige un color</option>
+            <option value="azul">Azul</option>
+            <option value="verde">Verde</option>
+          </select>
+          <p>Subtotal: $<span id="subtotal-lap-1">0.00</span> MXN</p>
+        </article>
+
+        <article class="producto">
+          <img src="https://www.muycomputer.com/wp-content/uploads/2026/10/HP_OmniBook_5.jpg" alt="HP Pavilion Aero 13">
+          <h3>HP Pavilion Aero 13</h3>
+          <p>Procesador gama alta: AMD Ryzen 7 o Intel Core i7. Cámara web integrada HP Wide Vision 720p HD o 5MP IR. Panel IPS antirreflejo de 13.3 o 14 pulgadas WUXGA (1920x1200) y 400 nits. SSD PCIe NVMe M.2 de 512 GB o 1 TB.</p>
+          <p class="precio">Precio: $16,499.00</p>
+          <label for="cantidad-lap-2">Cantidad: </label>
+          <input type="number" id="cantidad-lap-2" min="0" max="999" step="1" value="0" data-cantidad-pedido data-nombre-producto="HP Pavilion Aero 13" name="cantidades[hp_pavilion_aero_13]" form="form-confirmar">
+          <select id="color-lap-2" name="colores[hp_pavilion_aero_13]" form="form-confirmar">
+            <option value="">Elige un color</option>
+            <option value="rosa">Rosa</option>
+            <option value="verde">Verde</option>
+            <option value="azul">Azul</option>
+            <option value="gris">Gris</option>
+          </select>
+          <p>Subtotal: $<span id="subtotal-lap-2">0.00</span> MXN</p>
+        </article>
+
+        <article class="producto">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQwBWFXOdxJcrjVOe3JG949RPmIfPo_zzAoBPSOjTuwrw&s=10" alt="Lenovo ThinkPad X1 Yoga">
+          <h3>Lenovo ThinkPad X1 Yoga</h3>
+          <p>Procesador empresarial: Intel Core i5 / i7 vPro o Intel Core Ultra 7. Cámara FHD 1080p o 5MP IR con obturador ThinkShutter. Panel IPS táctil convertible 360° de 14 pulgadas WUXGA (1920x1200) y 400 nits. SSD de 512 GB o 1 TB.</p>
+          <p class="precio">Precio: $24,999.00</p>
+          <label for="cantidad-lap-3">Cantidad: </label>
+          <input type="number" id="cantidad-lap-3" min="0" max="999" step="1" value="0" data-cantidad-pedido data-nombre-producto="Lenovo ThinkPad X1 Yoga" name="cantidades[lenovo_thinkpad_x1_yoga]" form="form-confirmar">
+          <select id="color-lap-3" name="colores[lenovo_thinkpad_x1_yoga]" form="form-confirmar">
+            <option value="">Elige un color</option>
+            <option value="negro">Negro</option>
+            <option value="gris">Gris</option>
+          </select>
+          <p>Subtotal: $<span id="subtotal-lap-3">0.00</span> MXN</p>
+        </article>
+
+        <article class="producto">
+          <img src="https://s7d1.scene7.com/is/image/Lenovoassetsprod/lenovo-ideapad-vibe-color-family?1920X1080jpeg" alt="Lenovo Yoga Slim 7">
+          <h3>Lenovo Yoga Slim 7</h3>
+          <p>Procesador: AMD Ryzen 5 / Ryzen 7 o Intel Core Ultra 5 / Ultra 7. Cámara FHD 1080p con sensor IR y obturador electrónico. Panel OLED o IPS antirreflejo de 14 pulgadas WUXGA (1920x1200). SSD de 512 GB o 1 TB.</p>
+          <p class="precio">Precio: $17,999.00</p>
+          <label for="cantidad-lap-4">Cantidad: </label>
+          <input type="number" id="cantidad-lap-4" min="0" max="999" step="1" value="0" data-cantidad-pedido data-nombre-producto="Lenovo Yoga Slim 7" name="cantidades[lenovo_yoga_slim_7]" form="form-confirmar">
+          <select id="color-lap-4" name="colores[lenovo_yoga_slim_7]" form="form-confirmar">
+            <option value="">Elige un color</option>
+            <option value="rosa">Rosa</option>
+            <option value="verde">Verde</option>
+            <option value="azul">Azul</option>
+            <option value="cobre">Cobre</option>
+            <option value="dorado">Dorado</option>
+            <option value="plata">Plata</option>
+            <option value="celeste">Celeste</option>
+          </select>
+          <p>Subtotal: $<span id="subtotal-lap-4">0.00</span> MXN</p>
+        </article>
+
+        <article class="producto">
+          <img src="https://media.gq.com.mx/photos/69b062c9e9a9d9bdd35c8cce/1:1/w_2560,h_2560,c_limit/Apple-MacBook-Neo-color-lineup-260304.jpg" alt="Apple MacBook Air (M3 / M4)">
+          <h3>Apple MacBook Air (M3/M4)</h3>
+          <p>Chip Apple M3 o M4 de 8 núcleos con GPU de hasta 10 núcleos y Neural Engine de 16 núcleos. Cámara FaceTime HD 1080p y tres micrófonos. Pantalla Liquid Retina IPS de 13.6 o 15.3 pulgadas (2560x1664) con True Tone. SSD de 256 GB o 512 GB.</p>
+          <p class="precio">Precio: $22,999.00</p>
+          <label for="cantidad-lap-5">Cantidad: </label>
+          <input type="number" id="cantidad-lap-5" min="0" max="999" step="1" value="0" data-cantidad-pedido data-nombre-producto="Apple MacBook Air (M3/M4)" name="cantidades[apple_macbook_air_m3_m4]" form="form-confirmar">
+          <select id="color-lap-5" name="colores[apple_macbook_air_m3_m4]" form="form-confirmar">
+            <option value="">Elige un color</option>
+            <option value="plata">Plata</option>
+            <option value="rosa">Rosa</option>
+            <option value="amarillo">Amarillo</option>
+            <option value="azul-medianoche">Azul medianoche</option>
+          </select>
+          <p>Subtotal: $<span id="subtotal-lap-5">0.00</span> MXN</p>
+        </article>
+
+        <article class="producto">
+          <img src="https://i.blogs.es/764c83/macbook-colores/450_1000.webp" alt="Apple MacBook Air">
+          <h3>Apple MacBook Air</h3>
+          <p>Chip Apple M3 o M4 de 8 núcleos con GPU integrada y arquitectura unificada. Cámara FaceTime HD 1080p y sistema de tres micrófonos. Pantalla Liquid Retina IPS de 13.6 pulgadas (2560x1664) con True Tone. SSD de 256 GB o 512 GB.</p>
+          <p class="precio">Precio: $22,999.00</p>
+          <label for="cantidad-lap-6">Cantidad: </label>
+          <input type="number" id="cantidad-lap-6" min="0" max="999" step="1" value="0" data-cantidad-pedido data-nombre-producto="Apple MacBook Air" name="cantidades[apple_macbook_air]" form="form-confirmar">
+          <select id="color-lap-6" name="colores[apple_macbook_air]" form="form-confirmar">
+            <option value="">Elige un color</option>
+            <option value="verde-limon">Verde limón</option>
+            <option value="amarillo">Amarillo</option>
+            <option value="turquesa">Turquesa</option>
+            <option value="rosa">Rosa</option>
+            <option value="plata">Plata</option>
+            <option value="gris-espacial">Gris espacial</option>
+          </select>
+          <p>Subtotal: $<span id="subtotal-lap-6">0.00</span> MXN</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- OTROS -->
+    <section id="otros" aria-labelledby="titulo-otros">
+      <h2 id="titulo-otros">Otros productos y accesorios</h2>
+      <div class="contenedor-productos">
+        <article class="producto">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKuf4izc7WlTiwrDF9zHDs3Sj80UiocpZIKsHNhkttEQ&s=10" alt="Apple Watch Series 10">
+          <h3>Apple Watch Series 10</h3>
+          <p>Pantalla OLED gran angular siempre activa con mayor brillo. Sensores de frecuencia cardíaca, oxígeno en sangre y temperatura del agua. Resistencia al agua hasta 50 m y carga rápida.</p>
+          <p class="precio">Precio: $8,999.00</p>
+          <label for="cantidad-otr-1">Cantidad: </label>
+          <input type="number" id="cantidad-otr-1" min="0" max="999" step="1" value="0" data-cantidad-pedido data-nombre-producto="Apple Watch Series 10" name="cantidades[apple_watch_series_10]" form="form-confirmar">
+          <label for="color-otr-1">Color: </label>
+          <select id="color-otr-1" name="colores[apple_watch_series_10]" form="form-confirmar">
+            <option value="">Elige un color</option>
+            <option value="negro">Negro azabache</option>
+            <option value="plata">Plata</option>
+            <option value="oro-rosa">Oro rosa</option>
+          </select>
+          <p>Subtotal: $<span id="subtotal-otr-1">0.00</span> MXN</p>
+        </article>
+
+        <article class="producto">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQYP5nzYFPmeQqCgF_Hd8eeqiTg4KRm15irNg1u9ykmhA&s=10" alt="AirPods Pro">
+          <h3>AirPods Pro</h3>
+          <p>Cancelación activa de ruido y modo ambiente adaptativo. Audio espacial personalizado con seguimiento dinámico de cabeza. Estuche MagSafe resistente al polvo y al agua.</p>
+          <p class="precio">Precio: $5,499.00</p>
+          <label for="cantidad-otr-2">Cantidad: </label>
+          <input type="number" id="cantidad-otr-2" min="0" max="999" step="1" value="0" data-cantidad-pedido data-nombre-producto="AirPods Pro" name="cantidades[airpods_pro]" form="form-confirmar">
+          <label for="color-otr-2">Color: </label>
+          <select id="color-otr-2" name="colores[airpods_pro]" form="form-confirmar">
+            <option value="">Elige un color</option>
+            <option value="blanco">Blanco</option>
+            <option value="gris">Gris</option>
+          </select>
+          <p>Subtotal: $<span id="subtotal-otr-2">0.00</span> MXN</p>
+        </article>
+
+        <article class="producto">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQa6dL-gBKROe4e-7G0IfPgqyKUWN6Sh2FldXY0idc4bA&s=10" alt="Samsung Galaxy Buds3 Pro">
+          <h3>Samsung Galaxy Buds3 Pro</h3>
+          <p>Sonido de alta fidelidad con doble amplificador y cancelación inteligente de ruido. Diseño ergonómico con Blade Lights en el estuche. Certificación IP57.</p>
+          <p class="precio">Precio: $4,299.00</p>
+          <label for="cantidad-otr-3">Cantidad: </label>
+          <input type="number" id="cantidad-otr-3" min="0" max="999" step="1" value="0" data-cantidad-pedido data-nombre-producto="Samsung Galaxy Buds3 Pro" name="cantidades[samsung_galaxy_buds3_pro]" form="form-confirmar">
+          <label for="color-otr-3">Color: </label>
+          <select id="color-otr-3" name="colores[samsung_galaxy_buds3_pro]" form="form-confirmar">
+            <option value="">Elige un color</option>
+            <option value="plata">Plata</option>
+            <option value="blanco">Blanco</option>
+          </select>
+          <p>Subtotal: $<span id="subtotal-otr-3">0.00</span> MXN</p>
+        </article>
+
+        <article class="producto">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcShO43cwVl7k2EQGeaN7gQ36mUwl9SZ4MAOpcr65qI5-w&s=10" alt="Xiaomi Smart Band">
+          <h3>Xiaomi Smart Band</h3>
+          <p>Pantalla AMOLED táctil a color. Monitoreo continuo de ritmo cardíaco, sueño y más de 100 modos deportivos. Batería de hasta 14 días y resistencia 5 ATM.</p>
+          <p class="precio">Precio: $1,199.00</p>
+          <label for="cantidad-otr-4">Cantidad: </label>
+          <input type="number" id="cantidad-otr-4" min="0" max="999" step="1" value="0" data-cantidad-pedido data-nombre-producto="Xiaomi Smart Band" name="cantidades[xiaomi_smart_band]" form="form-confirmar">
+          <label for="color-otr-4">Color: </label>
+          <select id="color-otr-4" name="colores[xiaomi_smart_band]" form="form-confirmar">
+            <option value="">Elige un color</option>
+            <option value="negro">Negro</option>
+            <option value="rosa">Rosa</option>
+            <option value="azul">Azul</option>
+          </select>
+          <p>Subtotal: $<span id="subtotal-otr-4">0.00</span> MXN</p>
+        </article>
+
+        <article class="producto">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6BSo0laYtnRzyqG-voIwsYgzFIQOOtrzt1f3a9ZLWIA&s" alt="Power Bank 20,000 mAh">
+          <h3>Power Bank 20,000 mAh</h3>
+          <p>Capacidad de 20,000 mAh para cargar celulares, tablets o audífonos. Carga rápida bidireccional USB-C y USB-A, indicador LED y protecciones de seguridad.</p>
+          <p class="precio">Precio: $899.00</p>
+          <label for="cantidad-otr-5">Cantidad: </label>
+          <input type="number" id="cantidad-otr-5" min="0" max="999" step="1" value="0" data-cantidad-pedido data-nombre-producto="Power Bank 20,000 mAh" name="cantidades[power_bank_20_000_mah]" form="form-confirmar">
+          <label for="color-otr-5">Color: </label>
+          <select id="color-otr-5" name="colores[power_bank_20_000_mah]" form="form-confirmar">
+            <option value="">Elige un color</option>
+            <option value="negro">Negro</option>
+            <option value="blanco">Blanco</option>
+            <option value="gris">Gris</option>
+          </select>
+          <p>Subtotal: $<span id="subtotal-otr-5">0.00</span> MXN</p>
+        </article>
+
+        <article class="producto">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTc2T2CFa-3SlzVLxwdp1yHgMvLRFBJeOIk52WYD2P-JA&s=10" alt="Audífonos Over-Ear Bluetooth">
+          <h3>Audífonos Over-Ear Bluetooth</h3>
+          <p>Almohadillas acolchadas de espuma viscoelástica. Conexión inalámbrica con hasta 30 horas de batería, micrófono integrado y cable auxiliar de respaldo.</p>
+          <p class="precio">Precio: $1,599.00</p>
+          <label for="cantidad-otr-6">Cantidad: </label>
+          <input type="number" id="cantidad-otr-6" min="0" max="999" step="1" value="0" data-cantidad-pedido data-nombre-producto="Audífonos Over-Ear Bluetooth" name="cantidades[audifonos_over_ear_bluetooth]" form="form-confirmar">
+          <label for="color-otr-6">Color: </label>
+          <select id="color-otr-6" name="colores[audifonos_over_ear_bluetooth]" form="form-confirmar">
+            <option value="">Elige un color</option>
+            <option value="negro">Negro</option>
+            <option value="azul">Azul</option>
+            <option value="crema">Crema</option>
+          </select>
+          <p>Subtotal: $<span id="subtotal-otr-6">0.00</span> MXN</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- SHOPPING -->
+    <section id="shopping" aria-labelledby="titulo-shopping">
+      <section class="resumen-compra">
+        <h2 id="titulo-shopping">Resumen de mi compra</h2>
+        <button type="button" id="calcular-compra">Calcular compra</button>
+        <button type="button" id="vaciar-pedido">Vaciar pedido</button>
+        <p>Importe: $<span id="importe-compra">0.00</span></p>
+        <p>Descuento: $<span id="descuento-compra">0.00</span></p>
+        <p>Total a pagar: $<span id="total-final">0.00</span></p>
+      </section>
+
+      <section aria-labelledby="titulo-confirmacion">
+        <h2 id="titulo-confirmacion">Confirma tu pedido</h2>
+        <form id="form-confirmar" action="recibir_pedido.php" method="post">
+          <label for="cliente-pedido">Nombre del cliente</label>
+          <input id="cliente-pedido" name="cliente" type="text" required maxlength="60">
+
+          <label for="direccion-pedido">Dirección de entrega</label>
+          <input id="direccion-pedido" name="direccion" type="text" required maxlength="150">
+
+          <label for="fecha-pedido">Fecha de entrega</label>
+          <input id="fecha-pedido" name="fecha" type="date" required>
+
+          <label for="horario-pedido">Horario de entrega</label>
+          <select id="horario-pedido" name="hora" required>
+            <option value="">Elige un horario</option>
+            <option value="10:00">10:00</option>
+            <option value="12:00">12:00</option>
+            <option value="16:00">16:00</option>
+          </select>
+
+          <button type="submit">Confirmar pedido</button>
+        </form>
+        <div id="mensaje-pedido" role="status"></div>
+      </section>
+
+      <p style="text-align: center; margin: 2rem;">
+        <a href="historial_pedido.php" class="btn-historial">Ver Historial de pedidos</a>
+      </p>
+    </section>
+  </main>
+
+  <footer style="text-align: center;">
+       <p>&copy; Ipoint store - 2026</p>
+   </footer>
+  <script src="script.js" defer></script>
+</body>
+</html>
+
